@@ -1,0 +1,22 @@
+{
+  "name": "Autograph Vault",
+  "short_name": "AutoVault",
+  "description": "Track your sports memorabilia autograph collection",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#1e3a5f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%231e3a5f'/><path d='M120 50a20 20 0 0 1 28 28L82 144l-38 10 10-38Z' fill='none' stroke='%23e8a838' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%231e3a5f'/><path d='M320 130a54 54 0 0 1 76 76L218 384l-102 28 28-102Z' fill='none' stroke='%23e8a838' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
